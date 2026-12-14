@@ -1,0 +1,1035 @@
+/* ============================================================================
+   数见·启思 · 开屏登录页样式（方案 A + 形态 1）
+   浅色默认：数学制图白板 / 学术手稿画室（与主界面 #FBFCFA / #126B62 一脉相承）
+   深色模式：.dark / .theme-glass 自动切换为深海石板黑板 + 磨砂侧栏
+   ============================================================================ */
+
+.layout {
+  /* Daylight Drafting Studio tokens (matched to main workspace) */
+  --studio-bg: #f6f9f7;
+  --studio-bg-grad: linear-gradient(155deg, #f9fbfa 0%, #f1f6f3 56%, #f7faf8 100%);
+  --studio-glow-a: rgba(18, 107, 98, 0.085);
+  --studio-glow-b: rgba(196, 140, 48, 0.055);
+  --studio-glow-c: rgba(18, 107, 98, 0.04);
+
+  --ink-primary: #162b27;
+  --ink-secondary: #536b64;
+  --ink-muted: #6c827b;
+  --brand-jade: #126b62;
+  --brand-jade-hover: #0e5951;
+  --brand-jade-ink: #ffffff;
+  --brand-soft: #e6f0ea;
+  --brand-brass: #a86b14;
+
+  --grid-line: rgba(18, 107, 98, 0.068);
+  --watermark-fill: rgba(18, 107, 98, 0.032);
+  --watermark-stroke: rgba(18, 107, 98, 0.082);
+  --ruler-line: rgba(18, 107, 98, 0.14);
+  --ruler-tick: rgba(18, 107, 98, 0.16);
+  --ruler-major: rgba(176, 114, 24, 0.42);
+  --ruler-text: rgba(68, 94, 87, 0.56);
+  --motif-stroke: rgba(18, 107, 98, 0.16);
+  --motif-accent: rgba(176, 114, 24, 0.52);
+  --motif-dot: #b87414;
+  --motif-label: rgba(154, 96, 16, 0.72);
+
+  --hero-grad: linear-gradient(96deg, #162b27 0%, #126b62 58%, #9e6514 100%);
+  --pill-bg: rgba(255, 255, 255, 0.80);
+  --pill-border: #d9e3dd;
+  --pill-shadow: 0 4px 16px -8px rgba(18, 56, 48, 0.12);
+  --pill-hover: rgba(18, 107, 98, 0.06);
+  --pill-active-bg: #e6f0ea;
+  --pill-active-border: rgba(18, 107, 98, 0.28);
+  --pill-active-ink: #0f5f57;
+  --telemetry-readout: #2e4843;
+
+  /* Right Access Studio Rail (Form 1: sleek full-height minimalist side panel) */
+  --rail-bg: rgba(255, 255, 255, 0.82);
+  --rail-border: #dce5df;
+  --input-bg: #fbfcfa;
+  --input-focus-bg: #ffffff;
+  --input-border: #d0dcd5;
+  --focus-ring: rgba(18, 107, 98, 0.18);
+  --alert-ink: #a62c26;
+  --alert-border: rgba(190, 72, 66, 0.36);
+  --alert-bg: rgba(190, 72, 66, 0.065);
+  --success-ink: #0e6055;
+  --success-border: rgba(18, 107, 98, 0.30);
+  --success-bg: rgba(18, 107, 98, 0.075);
+
+  position: relative;
+  isolation: isolate;
+  height: 100vh;
+  height: 100dvh;
+  overflow-x: hidden;
+  overflow-y: auto;
+  background-color: var(--studio-bg);
+  color: var(--ink-primary);
+}
+
+:global(.dark) .layout,
+:global(.theme-glass) .layout {
+  --studio-bg: #071316;
+  --studio-bg-grad: linear-gradient(155deg, #061114 0%, #09191d 52%, #061216 100%);
+  --studio-glow-a: rgba(34, 148, 136, 0.24);
+  --studio-glow-b: rgba(240, 198, 116, 0.11);
+  --studio-glow-c: rgba(28, 98, 108, 0.18);
+
+  --ink-primary: #f2f6f3;
+  --ink-secondary: #9bb5ae;
+  --ink-muted: #7c9790;
+  --brand-jade: #52d6c4;
+  --brand-jade-hover: #6de3d3;
+  --brand-jade-ink: #07201c;
+  --brand-soft: rgba(82, 214, 196, 0.14);
+  --brand-brass: #f0c674;
+
+  --grid-line: rgba(154, 212, 202, 0.105);
+  --watermark-fill: rgba(243, 246, 242, 0.035);
+  --watermark-stroke: rgba(132, 218, 206, 0.085);
+  --ruler-line: rgba(146, 212, 202, 0.14);
+  --ruler-tick: rgba(146, 212, 202, 0.16);
+  --ruler-major: rgba(240, 198, 116, 0.36);
+  --ruler-text: rgba(176, 212, 206, 0.44);
+  --motif-stroke: rgba(150, 214, 204, 0.16);
+  --motif-accent: rgba(240, 198, 116, 0.44);
+  --motif-dot: #f0c674;
+  --motif-label: rgba(240, 198, 116, 0.58);
+
+  --hero-grad: linear-gradient(95deg, #f3f7f4 6%, #6be3d2 56%, #f0c674 96%);
+  --pill-bg: rgba(10, 26, 30, 0.72);
+  --pill-border: rgba(132, 218, 206, 0.18);
+  --pill-shadow: 0 8px 24px -12px rgba(0, 0, 0, 0.48);
+  --pill-hover: rgba(255, 255, 255, 0.06);
+  --pill-active-bg: rgba(86, 218, 200, 0.14);
+  --pill-active-border: rgba(86, 218, 200, 0.34);
+  --pill-active-ink: #f2f6f3;
+  --telemetry-readout: rgba(212, 238, 232, 0.88);
+
+  --rail-bg: rgba(11, 25, 29, 0.78);
+  --rail-border: rgba(132, 218, 206, 0.16);
+  --input-bg: rgba(7, 18, 21, 0.72);
+  --input-focus-bg: rgba(11, 26, 30, 0.92);
+  --input-border: rgba(146, 206, 196, 0.24);
+  --focus-ring: rgba(82, 214, 196, 0.25);
+  --alert-ink: #ffb4ad;
+  --alert-border: rgba(255, 144, 134, 0.34);
+  --alert-bg: rgba(255, 120, 110, 0.12);
+  --success-ink: #9bf0e2;
+  --success-border: rgba(82, 214, 196, 0.34);
+  --success-bg: rgba(82, 214, 196, 0.12);
+}
+
+/* ============================================================================
+   Full-Bleed Mathematical Drafting Studio Backdrop (pointer-events: none)
+   ============================================================================ */
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.atmosphere {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(58% 54% at 24% 34%, var(--studio-glow-a), transparent 72%),
+    radial-gradient(46% 42% at 58% 82%, var(--studio-glow-b), transparent 68%),
+    radial-gradient(48% 58% at 88% 18%, var(--studio-glow-c), transparent 72%),
+    var(--studio-bg-grad);
+}
+
+.gridOverlay {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 56px 56px;
+  -webkit-mask-image: radial-gradient(
+    ellipse 84% 78% at 36% 46%,
+    #000 18%,
+    rgba(0, 0, 0, 0.45) 64%,
+    transparent 100%
+  );
+  mask-image: radial-gradient(
+    ellipse 84% 78% at 36% 46%,
+    #000 18%,
+    rgba(0, 0, 0, 0.45) 64%,
+    transparent 100%
+  );
+}
+
+.watermark {
+  position: absolute;
+  left: -1.5vw;
+  top: 2vh;
+  font-family: var(--font-serif), "STIX Two Math", Georgia, "Times New Roman", serif;
+  font-size: clamp(132px, 16vw, 240px);
+  font-weight: 400;
+  line-height: 0.9;
+  letter-spacing: 0.08em;
+  color: var(--watermark-fill);
+  user-select: none;
+  white-space: nowrap;
+}
+
+@supports (-webkit-text-stroke: 1px #000) {
+  .watermark {
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke: 1px var(--watermark-stroke);
+  }
+}
+
+.rulerTop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 66%;
+  height: 28px;
+  opacity: 0.82;
+  -webkit-mask-image: linear-gradient(90deg, #000 0%, #000 68%, transparent 100%);
+  mask-image: linear-gradient(90deg, #000 0%, #000 68%, transparent 100%);
+}
+
+.rulerLine {
+  stroke: var(--ruler-line);
+  stroke-width: 1;
+}
+
+.rulerTick {
+  stroke: var(--ruler-tick);
+  stroke-width: 1;
+}
+
+.rulerTickMajor {
+  stroke: var(--ruler-major);
+  stroke-width: 1;
+}
+
+.rulerLabel {
+  fill: var(--ruler-text);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 9px;
+}
+
+.cornerMotif {
+  position: absolute;
+  left: 44%;
+  top: 7%;
+  width: clamp(148px, 13.5vw, 204px);
+  height: clamp(148px, 13.5vw, 204px);
+  opacity: 0.72;
+}
+
+.motifThin {
+  fill: none;
+  stroke: var(--motif-stroke);
+  stroke-width: 1;
+}
+
+.motifDashed {
+  fill: none;
+  stroke: var(--motif-stroke);
+  stroke-width: 1;
+  stroke-dasharray: 3 4;
+}
+
+.motifAccent {
+  stroke: var(--motif-accent);
+  stroke-width: 1.2;
+}
+
+.motifDot {
+  fill: var(--motif-dot);
+  opacity: 0.78;
+}
+
+.motifLabel {
+  fill: var(--motif-label);
+  font-family: var(--font-serif), Georgia, serif;
+  font-style: italic;
+  font-size: 11px;
+}
+
+/* ============================================================================
+   Main Shell Grid — Full-bleed Studio Stage + Full-height Minimalist Auth Rail
+   ============================================================================ */
+
+.shell {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(400px, 34vw, 500px);
+  min-height: 100%;
+  width: 100%;
+}
+
+/* ============================================================================
+   Left Mathematical Studio Stage
+   ============================================================================ */
+
+.showcase {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-width: 0;
+  max-width: 980px;
+  width: 100%;
+  margin-inline: auto;
+  padding: clamp(24px, 3.6vh, 42px) clamp(28px, 4.4vw, 72px) clamp(24px, 3.4vh, 38px);
+  gap: clamp(10px, 1.8vh, 22px);
+}
+
+.showcaseHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brandMark {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  flex: none;
+  box-shadow: 0 6px 18px -8px rgba(18, 107, 98, 0.34);
+}
+
+.brandText {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.brandName {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ink-primary);
+  line-height: 1.2;
+}
+
+.brandSub {
+  font-size: 12px;
+  color: var(--ink-secondary);
+  letter-spacing: 0.02em;
+}
+
+/* Live Interactive Math Canvas Stage */
+.mathStage {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 230px;
+  max-height: 460px;
+  width: 100%;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+
+.mathStage:active {
+  cursor: grabbing;
+}
+
+.showcase[data-scene="calculus"] .mathStage {
+  cursor: ew-resize;
+}
+
+.mathCanvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.telemetryBar {
+  position: absolute;
+  left: 0;
+  bottom: 4px;
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--pill-bg);
+  border: 1px solid var(--pill-border);
+  box-shadow: var(--pill-shadow);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  pointer-events: none;
+}
+
+.formulaText {
+  font-family: var(--font-serif), "STIX Two Math", Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--brand-brass);
+  letter-spacing: 0.01em;
+}
+
+.telemetrySep {
+  width: 1px;
+  height: 11px;
+  background: var(--pill-border);
+}
+
+.readoutText {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+  color: var(--telemetry-readout);
+}
+
+.stageHint {
+  position: absolute;
+  right: 2px;
+  bottom: 9px;
+  font-size: 11.5px;
+  color: var(--ink-muted);
+  pointer-events: none;
+  letter-spacing: 0.02em;
+}
+
+/* Editorial Discipline Copy */
+.showcaseFooter {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(16px, 2.4vh, 26px);
+}
+
+.copyBlock {
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+.copyOut {
+  opacity: 0;
+  transform: translateY(4px);
+}
+
+.sceneTag {
+  margin-bottom: 10px;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--brand-brass);
+}
+
+.heroTitle {
+  margin: 0;
+  font-size: clamp(32px, 3.6vw, 54px);
+  line-height: 1.16;
+  letter-spacing: -0.025em;
+  overflow-wrap: normal;
+  word-break: keep-all;
+}
+
+.heroLine1,
+.heroLine2 {
+  display: block;
+}
+
+.heroLine1 {
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.heroLine2 {
+  font-weight: 300;
+  color: var(--brand-jade);
+  letter-spacing: -0.01em;
+}
+
+@supports (background-clip: text) or (-webkit-background-clip: text) {
+  .heroLine2 {
+    background-image: var(--hero-grad);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+  }
+}
+
+.heroLede {
+  margin-top: 12px;
+  max-width: 34em;
+  font-size: clamp(13.5px, 1.05vw, 15px);
+  line-height: 1.72;
+  color: var(--ink-secondary);
+}
+
+/* Compact Scene Switcher Dock */
+.dockRow {
+  display: flex;
+  align-items: center;
+}
+
+.sceneDock {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding: 5px;
+  border-radius: 14px;
+  background: var(--pill-bg);
+  border: 1px solid var(--pill-border);
+  box-shadow: var(--pill-shadow);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+
+.dockPill {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 36px;
+  padding: 0 13px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  overflow: hidden;
+  transition: background-color 160ms ease, color 160ms ease, box-shadow 160ms ease;
+}
+
+.dockPill:hover {
+  color: var(--ink-primary);
+  background: var(--pill-hover);
+}
+
+.dockPill[aria-pressed="true"] {
+  color: var(--pill-active-ink);
+  font-weight: 600;
+  background: var(--pill-active-bg);
+  box-shadow: inset 0 0 0 1px var(--pill-active-border);
+}
+
+.dockPill[aria-pressed="true"] svg {
+  color: var(--brand-jade);
+}
+
+.dockProgress {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--brand-jade), var(--brand-brass));
+  transform-origin: left center;
+  animation: dockFill 11s linear forwards;
+}
+
+@keyframes dockFill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.dockPlayBtn {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 36px;
+  border-radius: 9px;
+  color: var(--ink-muted);
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+.dockPlayBtn:hover {
+  color: var(--ink-primary);
+  background: var(--pill-hover);
+}
+
+.dockPill:focus-visible,
+.dockPlayBtn:focus-visible {
+  outline: 2px solid var(--brand-jade);
+  outline-offset: 2px;
+}
+
+/* ============================================================================
+   Right Access Rail (Form 1: Seamless Minimalist Studio Side Panel)
+   No floating white box — full-height translucent panel echoing main sidebar
+   ============================================================================ */
+
+.access {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100%;
+  padding: clamp(32px, 5vh, 64px) clamp(28px, 3.8vw, 56px);
+  background: var(--rail-bg);
+  border-left: 1px solid var(--rail-border);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+  backdrop-filter: blur(22px) saturate(140%);
+}
+
+.panel {
+  width: 100%;
+  max-width: 348px;
+  animation: panelEnter 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes panelEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Editorial Underline Mode Tabs (Sign in / Create account) */
+.modeTabs {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid var(--rail-border);
+}
+
+.modeTab {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 2px 12px;
+  font-size: 14.5px;
+  font-weight: 500;
+  color: var(--ink-muted);
+  text-decoration: none;
+  transition: color 150ms ease;
+}
+
+.modeTab:hover {
+  color: var(--ink-primary);
+}
+
+.modeTabActive {
+  color: var(--ink-primary);
+  font-weight: 650;
+}
+
+.modeTabActive::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  border-radius: 2px 2px 0 0;
+  background: var(--brand-jade);
+}
+
+.panelIntro {
+  margin-bottom: 24px;
+}
+
+.panelHeading {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--ink-primary);
+  line-height: 1.2;
+}
+
+.panelSub {
+  margin-top: 8px;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+.form {
+  display: grid;
+  gap: 17px;
+}
+
+.field {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+}
+
+.field label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.field input {
+  display: block;
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 14px;
+  border: 1px solid var(--input-border);
+  border-radius: 10px;
+  color: var(--ink-primary);
+  background: var(--input-bg);
+  font-size: 15px;
+  transition: border-color 150ms ease, background-color 150ms ease, box-shadow 150ms ease;
+}
+
+.field input::placeholder {
+  color: color-mix(in srgb, var(--ink-muted), transparent 28%);
+}
+
+.field input:focus {
+  border-color: var(--brand-jade);
+  background: var(--input-focus-bg);
+  outline: none;
+  box-shadow: 0 0 0 3.5px var(--focus-ring);
+}
+
+/* Override browser yellow/blue autofill background so inputs stay cohesive */
+.field input:-webkit-autofill,
+.field input:-webkit-autofill:hover,
+.field input:-webkit-autofill:focus {
+  -webkit-text-fill-color: var(--ink-primary);
+  -webkit-box-shadow: 0 0 0 1000px var(--input-bg) inset;
+  box-shadow: 0 0 0 1000px var(--input-bg) inset;
+  transition: background-color 9999s ease-out 0s;
+}
+
+.emailActions {
+  display: grid;
+  justify-items: start;
+  gap: 0.65rem;
+  min-width: 0;
+}
+
+.emailButton {
+  border: 1px solid currentColor;
+  border-radius: 10px;
+  padding: 0.5rem 0.85rem;
+  font-size: 0.85rem;
+}
+
+.emailButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.accountLink {
+  justify-self: end;
+  font-size: 0.85rem;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.passwordBox {
+  position: relative;
+}
+
+.passwordBox input {
+  padding-inline-end: 46px;
+}
+
+.passwordBox button {
+  position: absolute;
+  inset-block: 2px;
+  inset-inline-end: 3px;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  border-radius: 8px;
+  color: var(--ink-muted);
+  transition: color 140ms ease;
+}
+
+.passwordBox button:hover {
+  color: var(--brand-jade);
+}
+
+.passwordBox button:focus-visible {
+  outline: 2px solid var(--brand-jade);
+  outline-offset: -2px;
+}
+
+.hint {
+  color: var(--ink-muted);
+  font-size: 12.5px;
+}
+
+.message {
+  padding: 10px 13px;
+  border: 1px solid var(--input-border);
+  border-radius: 10px;
+  background: var(--input-bg);
+  font-size: 13.5px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.panel > .message {
+  margin-bottom: 18px;
+}
+
+.messageSuccess {
+  color: var(--success-ink);
+  border-color: var(--success-border);
+  background: var(--success-bg);
+}
+
+.message[role="alert"] {
+  color: var(--alert-ink);
+  border-color: var(--alert-border);
+  background: var(--alert-bg);
+}
+
+.submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  margin-top: 6px;
+  padding: 10px 18px;
+  border-radius: 10px;
+  background: var(--brand-jade);
+  color: var(--brand-jade-ink);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  box-shadow: 0 6px 18px -8px color-mix(in srgb, var(--brand-jade), #000 32%);
+  transition: background-color 150ms ease, transform 140ms ease, box-shadow 150ms ease;
+}
+
+.submit:enabled:hover {
+  background: var(--brand-jade-hover);
+  box-shadow: 0 8px 22px -8px color-mix(in srgb, var(--brand-jade), #000 22%);
+}
+
+.submit:enabled:active {
+  transform: translateY(1px);
+}
+
+.submit:disabled {
+  opacity: 0.72;
+  cursor: wait;
+}
+
+.submit:focus-visible,
+.modeTab:focus-visible {
+  outline: 2px solid var(--brand-jade);
+  outline-offset: 2px;
+}
+
+.registrationChoices {
+  display: grid;
+  gap: 10px;
+}
+
+.registrationChoices button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: 68px;
+  padding: 12px 15px;
+  border: 1px solid var(--input-border);
+  border-radius: 10px;
+  background: var(--input-bg);
+  text-align: start;
+}
+
+.registrationChoices button:hover {
+  border-color: var(--brand-jade);
+  background: var(--input-focus-bg);
+}
+
+.registrationChoices button:focus-visible,
+.changeRegistration:focus-visible {
+  outline: 2px solid var(--brand-jade);
+  outline-offset: 3px;
+}
+
+.registrationChoices button :is(strong, small) { display: block; }
+.registrationChoices button small { margin-top: 4px; color: var(--ink-secondary); }
+.registrationChoices button svg { flex: none; color: var(--brand-jade); }
+
+.changeRegistration {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  color: var(--brand-jade);
+  font-size: 13px;
+  margin-top: -9px;
+  margin-bottom: 7px;
+}
+
+/* ============================================================================
+   Responsive: Tablet & Mobile (Keep live math visual + login form above fold!)
+   ============================================================================ */
+
+@media (min-width: 961px) and (max-height: 800px) {
+  .mathStage {
+    max-height: 48dvh;
+  }
+}
+
+@media (max-width: 960px) {
+  .shell {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 100dvh;
+  }
+
+  .rulerTop,
+  .cornerMotif {
+    display: none;
+  }
+
+  .watermark {
+    font-size: 120px;
+    top: -10px;
+    left: -12px;
+  }
+
+  .showcase {
+    padding: 16px 20px 14px;
+    gap: 8px;
+  }
+
+  .mathStage {
+    flex: none;
+    min-height: 168px;
+    height: 176px;
+    max-height: 184px;
+    touch-action: pan-y;
+  }
+
+  .telemetryBar {
+    padding: 3px 10px;
+    gap: 8px;
+  }
+
+  .formulaText {
+    font-size: 11.5px;
+  }
+
+  .readoutText,
+  .telemetrySep,
+  .stageHint {
+    display: none;
+  }
+
+  .showcaseFooter {
+    gap: 10px;
+  }
+
+  .sceneTag {
+    margin-bottom: 3px;
+    font-size: 11.5px;
+  }
+
+  .heroTitle {
+    font-size: clamp(22px, 5.8vw, 29px);
+    line-height: 1.22;
+  }
+
+  .heroLede {
+    display: none;
+  }
+
+  .sceneDock {
+    width: 100%;
+    justify-content: space-between;
+    padding: 4px;
+  }
+
+  .dockPill {
+    flex: 1 1 auto;
+    justify-content: center;
+    height: 34px;
+    padding: 0 8px;
+    font-size: 12px;
+    gap: 5px;
+  }
+
+  .dockPlayBtn {
+    width: 30px;
+    height: 34px;
+    flex: none;
+  }
+
+  .access {
+    min-height: auto;
+    justify-content: flex-start;
+    padding: 20px 20px 30px;
+    border-left: none;
+    border-top: 1px solid var(--rail-border);
+  }
+
+  .panel {
+    max-width: 440px;
+  }
+
+  .modeTabs {
+    margin-bottom: 18px;
+  }
+
+  .panelIntro {
+    margin-bottom: 16px;
+  }
+
+  .panelHeading {
+    font-size: 22px;
+  }
+
+  .panelSub {
+    margin-top: 4px;
+    font-size: 13px;
+  }
+
+  .form {
+    gap: 13px;
+  }
+
+  .field input {
+    min-height: 44px;
+  }
+
+  .submit {
+    min-height: 46px;
+    margin-top: 2px;
+  }
+}
+
+@media (max-width: 420px) {
+  .dockPill svg {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .panel,
+  .copyBlock,
+  .dockProgress,
+  .dockPill,
+  .dockPlayBtn,
+  .field input,
+  .submit {
+    animation: none !important;
+    transition: none !important;
+  }
+}

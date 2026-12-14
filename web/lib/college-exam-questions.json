@@ -1,0 +1,593 @@
+[
+  {
+    "qid": "Q01",
+    "cat_id": 1,
+    "is_exam": true,
+    "max_score": 12,
+    "qtype": "解答",
+    "diff": "hard",
+    "kps": [
+      "公垂线与最短距离",
+      "空间直线方程"
+    ],
+    "typical_error": "向量外积与方向向量符号求取错误",
+    "title": "两异面直线公垂线方程与最短距离",
+    "question": "已知两异面直线方程分别为 $L_1: \\frac{x-1}{1} = \\frac{y-2}{1} = \\frac{z}{-1}$ 与 $L_2: \\frac{x}{2} = \\frac{y+1}{-1} = \\frac{z-1}{1}$。\n\n(1) 求两异面直线的公垂方向向量 $\\boldsymbol{s}$；\n(2) 求两异面直线之间的最短距离 $d$；\n(3) 求公垂线的对称式方程。",
+    "answer": "(1) $\\boldsymbol{s} = (0, 1, 1)$；\n(2) $d = \\sqrt{2}$；\n(3) $\\frac{x-1}{0} = \\frac{y-2}{1} = \\frac{z}{1}$",
+    "explanation": "【解析】\n1. 直线 $L_1$ 的方向向量 $\\boldsymbol{s}_1 = (1, 1, -1)$，$L_2$ 的方向向量 $\\boldsymbol{s}_2 = (2, -1, 1)$。\n公垂向量 $\\boldsymbol{s} = \\boldsymbol{s}_1 \\times \\boldsymbol{s}_2 = \\begin{vmatrix} \\boldsymbol{i} & \\boldsymbol{j} & \\boldsymbol{k} \\\\ 1 & 1 & -1 \\\\ 2 & -1 & 1 \\end{vmatrix} = (0, -3, -3) \\sim (0, 1, 1)$。\n2. 取 $M_1(1, 2, 0) \\in L_1, M_2(0, -1, 1) \\in L_2$，连接向量 $\\vec{M_2M_1} = (1, 3, -1)$。\n两异面直线间最短距离为射影距离：\n$$d = \\frac{|\\vec{M_2M_1} \\cdot \\boldsymbol{s}|}{|\\boldsymbol{s}|} = \\frac{|1\\times 0 + 3\\times 1 + (-1)\\times 1|}{\\sqrt{0^2 + 1^2 + 1^2}} = \\frac{2}{\\sqrt{2}} = \\sqrt{2}$$\n3. 设公垂足点联立参数方程，解得垂足 $P_1(1, 2, 0)$ 与 $P_2(1, 1, -1)$，进而写出公垂线对称式方程。"
+  },
+  {
+    "qid": "Q02",
+    "cat_id": 1,
+    "is_exam": true,
+    "max_score": 10,
+    "qtype": "解答",
+    "diff": "medium",
+    "kps": [
+      "空间直线方程",
+      "空间平面方程"
+    ],
+    "typical_error": "点法式代入计算失误",
+    "title": "空间直线与平面的交点及对称直线",
+    "question": "已知直线 $L: \\frac{x-1}{2} = \\frac{y+1}{-1} = \\frac{z}{1}$ 与平面 $\\Pi: x + y + z = 1$。\n\n(1) 求直线 $L$ 与平面 $\\Pi$ 的交点 $P$；\n(2) 求点 $A(1, -1, 0)$ 关于平面 $\\Pi$ 的对称点 $A'$；\n(3) 求直线 $L$ 关于平面 $\\Pi$ 的反射对称直线方程。",
+    "answer": "(1) $P(3, -2, 1)$；\n(2) $A'(5/3, -1/3, 2/3)$；\n(3) $\\frac{x-3}{-4} = \\frac{y+2}{5} = \\frac{z-1}{-1}$",
+    "explanation": "【解析】\n1. 直线 $L$ 参数方程为 $x = 1+2t, y = -1-t, z = t$。代入平面方程 $(1+2t) + (-1-t) + t = 1 \\Rightarrow 2t = 1 \\Rightarrow t = 1$。\n交点坐标为 $P(3, -2, 1)$。\n2. 过点 $A(1, -1, 0)$ 作垂直于平面的垂线，方向向量为法向量 $(1, 1, 1)$。求得垂足与对称点 $A'(5/3, -1/3, 2/3)$。\n3. 对称直线过交点 $P$ 与对称点 $A'$，方向向量 $\\vec{PA'} = (-4/3, 5/3, -1/3) \\sim (-4, 5, -1)$，写出对称直线方程。"
+  },
+  {
+    "qid": "Q03",
+    "cat_id": 1,
+    "is_exam": false,
+    "max_score": 5,
+    "qtype": "填空",
+    "diff": "easy",
+    "kps": [
+      "点面距离公式"
+    ],
+    "typical_error": "点法式代入计算失误",
+    "title": "点到平面的距离公式直接计算",
+    "question": "求点 $P(1, 2, -1)$ 到平面 $\\Pi: 2x - 2y + z - 5 = 0$ 的空间距离 $d$。",
+    "answer": "$d = \\frac{8}{3}$",
+    "explanation": "【解析】代入点到平面距离公式：\n$$d = \\frac{|2(1) - 2(2) + 1(-1) - 5|}{\\sqrt{2^2 + (-2)^2 + 1^2}} = \\frac{|2 - 4 - 1 - 5|}{\\sqrt{4 + 4 + 1}} = \\frac{8}{3}$$"
+  },
+  {
+    "qid": "Q04",
+    "cat_id": 1,
+    "is_exam": false,
+    "max_score": 5,
+    "qtype": "单选",
+    "diff": "medium",
+    "kps": [
+      "空间平面方程",
+      "空间直线方程"
+    ],
+    "typical_error": "二面角法向量夹角锐钝角未判别",
+    "title": "两平面垂直与平行条件的联立判定",
+    "question": "若平面 $\\Pi_1: Ax - 2y + z = 1$ 与平面 $\\Pi_2: 2x + 4y - Bz = 3$ 相互垂直，则常数 $A$ 与 $B$ 满足的关系式为：\n\nA. $2A - B = 8$\nB. $2A + B = 8$\nC. $A - 2B = 4$\nD. $A + B = 6$",
+    "options": {
+      "A": "2A - B = 8",
+      "B": "2A + B = 8",
+      "C": "A - 2B = 4",
+      "D": "A + B = 6"
+    },
+    "answer": "A",
+    "explanation": "【解析】两平面垂直等价于法向量点积为 0：\n$$\\boldsymbol{n}_1 \\cdot \\boldsymbol{n}_2 = (A, -2, 1) \\cdot (2, 4, -B) = 2A - 8 - B = 0 \\implies 2A - B = 8$$故选 A。"
+  },
+  {
+    "qid": "Q05",
+    "cat_id": 1,
+    "is_exam": true,
+    "max_score": 10,
+    "qtype": "解答",
+    "diff": "medium",
+    "kps": [
+      "空间直线方程",
+      "空间平面方程"
+    ],
+    "typical_error": "向量外积与方向向量符号求取错误",
+    "title": "过定点垂直于两已知平面的直线方程",
+    "question": "求过点 $M(2, -1, 3)$ 且同时垂直于平面 $\\Pi_1: x+y-z=2$ 和 $\\Pi_2: 2x-y+3z=1$ 的直线对称式方程。",
+    "answer": "$\\frac{x-2}{2} = \\frac{y+1}{-5} = \\frac{z-3}{-3}$",
+    "explanation": "【解析】所求直线与两平面均垂直，故其方向向量与两平面的法向量 $\\boldsymbol{n}_1=(1,1,-1)$ 与 $\\boldsymbol{n}_2=(2,-1,3)$ 均平行，方向向量可取两法向量的外积：\n$$\\boldsymbol{s} = \\boldsymbol{n}_1 \\times \\boldsymbol{n}_2 = \\begin{vmatrix} \\boldsymbol{i} & \\boldsymbol{j} & \\boldsymbol{k} \\\\ 1 & 1 & -1 \\\\ 2 & -1 & 3 \\end{vmatrix} = (2, -5, -3)$$\n故对称式方程为 $\\frac{x-2}{2} = \\frac{y+1}{-5} = \\frac{z-3}{-3}$。"
+  },
+  {
+    "qid": "Q06",
+    "cat_id": 1,
+    "is_exam": false,
+    "max_score": 5,
+    "qtype": "单选",
+    "diff": "easy",
+    "kps": [
+      "空间直线方程"
+    ],
+    "typical_error": "向量外积与方向向量符号求取错误",
+    "title": "空间直线的夹角余弦值计算",
+    "question": "直线 $L_1: \\frac{x}{1}=\\frac{y}{0}=\\frac{z}{1}$ 与直线 $L_2: \\frac{x}{0}=\\frac{y}{1}=\\frac{z}{1}$ 的夹角为：\n\nA. $\\pi/6$\nB. $\\pi/4$\nC. $\\pi/3$\nD. $\\pi/2$",
+    "options": {
+      "A": "π/6",
+      "B": "π/4",
+      "C": "π/3",
+      "D": "π/2"
+    },
+    "answer": "C",
+    "explanation": "【解析】方向向量 $\\boldsymbol{s}_1=(1,0,1)$，$\\boldsymbol{s}_2=(0,1,1)$。\n$$\\cos\\theta = \\frac{|1\\times 0 + 0\\times 1 + 1\\times 1|}{\\sqrt{1+0+1}\\sqrt{0+1+1}} = \\frac{1}{2} \\implies \\theta = \\frac{\\pi}{3}$$故选 C。"
+  },
+  {
+    "qid": "Q07",
+    "cat_id": 1,
+    "is_exam": false,
+    "max_score": 10,
+    "qtype": "证明",
+    "diff": "hard",
+    "kps": [
+      "空间直角坐标系",
+      "空间直线方程"
+    ],
+    "typical_error": "向量外积与方向向量符号求取错误",
+    "title": "空间四点共面的行列式充要条件证明",
+    "question": "证明：空间四点 $A(x_1,y_1,z_1), B(x_2,y_2,z_2), C(x_3,y_3,z_3), D(x_4,y_4,z_4)$ 共面的充要条件是混合积 $[\\vec{AB}, \\vec{AC}, \\vec{AD}] = 0$。",
+    "answer": "充要条件成立，即三向量线性相关且混合积为零。",
+    "explanation": "【证明】\n若四点共面，则以点 $A$ 为起点的三个向量 $\\vec{AB}, \\vec{AC}, \\vec{AD}$ 必在同一平面上，因而三向量线性相关，以其为棱构成的平行六面体体积为 0，即混合积 $[\\vec{AB}, \\vec{AC}, \\vec{AD}] = 0$。反之亦然。"
+  },
+  {
+    "qid": "Q08",
+    "cat_id": 1,
+    "is_exam": false,
+    "max_score": 8,
+    "qtype": "解答",
+    "diff": "medium",
+    "kps": [
+      "空间平面方程"
+    ],
+    "typical_error": "点法式代入计算失误",
+    "title": "平面束方程求解特殊垂直平面",
+    "question": "求过两相交平面 $x+y+z=1$ 与 $2x-y+3z=4$ 的交线，且垂直于 $xOy$ 坐标面的平面方程。",
+    "answer": "$x - 4y = -1$",
+    "explanation": "【解析】设通过交线的平面束方程为：\n$$(x+y+z-1) + \\lambda(2x-y+3z-4) = 0 \\iff (1+2\\lambda)x + (1-\\lambda)y + (1+3\\lambda)z - (1+4\\lambda) = 0$$\n由于该平面垂直于 $xOy$ 坐标面，其法向量的 $z$ 分量为 0，即 $1+3\\lambda=0 \\implies \\lambda=-1/3$。\n代入整理得 $x - 4y = -1$。"
+  },
+  {
+    "qid": "Q09",
+    "cat_id": 2,
+    "is_exam": true,
+    "max_score": 10,
+    "qtype": "解答",
+    "diff": "medium",
+    "kps": [
+      "参数方程导数",
+      "空间直线方程"
+    ],
+    "typical_error": "曲率计算公式分母指数混淆",
+    "title": "空间曲线在指定点处的切线与法平面方程",
+    "question": "已知空间曲线方程为参数形式 $\\boldsymbol{r}(t) = (t, t^2, t^3)$。\n\n(1) 求曲线在 $t=1$ 处的切向量与切线对称式方程；\n(2) 求曲线在 $t=1$ 处的法平面方程；\n(3) 求曲线在该点处的主法向量方向。",
+    "answer": "(1) $\\frac{x-1}{1} = \\frac{y-1}{2} = \\frac{z-1}{3}$；\n(2) $(x-1) + 2(y-1) + 3(z-1) = 0$；\n(3) $\\boldsymbol{n} = (-1, -1, 1)$",
+    "explanation": "【解析】\n1. 求一阶导数 $\\boldsymbol{r}'(t) = (1, 2t, 3t^2)$，在 $t=1$ 时切向量 $\\boldsymbol{r}'(1) = (1, 2, 3)$。\n切线方程为 $\\frac{x-1}{1} = \\frac{y-1}{2} = \\frac{z-1}{3}$。\n2. 法平面法向量即为切向量，方程为 $(x-1) + 2(y-1) + 3(z-1) = 0 \\iff x + 2y + 3z = 6$。\n3. 求二阶导数 $\\boldsymbol{r}''(1) = (0, 2, 6)$，主法向量与 $(\\boldsymbol{r}'\\times\\boldsymbol{r}'')\\times\\boldsymbol{r}'$ 同向，求得方向向量为 $(-1, -1, 1)$。"
+  },
+  {
+    "qid": "Q10",
+    "cat_id": 2,
+    "is_exam": true,
+    "max_score": 10,
+    "qtype": "解答",
+    "diff": "hard",
+    "kps": [
+      "曲率与曲率圆",
+      "参数方程导数"
+    ],
+    "typical_error": "曲率计算公式分母指数混淆",
+    "title": "平面参数曲线曲率与密切曲率圆",
+    "question": "设椭圆参数方程为 $x = 2\\cos t, y = \\sin t$。\n\n(1) 求椭圆在长轴端点 $t=0$ 处的曲率 $\\kappa$；\n(2) 求椭圆在该点处的曲率半径 $R$；\n(3) 求该点处的密切曲率圆方程。",
+    "answer": "(1) $\\kappa = 2$；\n(2) $R = 1/2$；\n(3) $(x - 3/2)^2 + y^2 = 1/4$",
+    "explanation": "【解析】\n1. 一阶导数：$x' = -2\\sin t, y' = \\cos t$；在 $t=0$ 处 $x'=0, y'=1$。\n二阶导数：$x'' = -2\\cos t, y'' = -\\sin t$；在 $t=0$ 处 $x''=-2, y''=0$。\n曲率公式：\n$$\\kappa = \\frac{|x' y'' - x'' y'|}{(x'^2 + y'^2)^{3/2}} = \\frac{|0\\times 0 - (-2)\\times 1|}{(0^2 + 1^2)^{3/2}} = \\frac{2}{1} = 2$$\n2. 曲率半径 $R = 1/\\kappa = 1/2$。\n3. $t=0$ 对应点为 $(2, 0)$，曲线凹向指向原点方向，法向中心沿负 $x$ 轴移动 $R=1/2$，曲率圆心为 $(2 - 1/2, 0) = (3/2, 0)$。\n曲率圆方程为 $(x - 3/2)^2 + y^2 = 1/4$。"
+  },
+  {
+    "qid": "Q11",
+    "cat_id": 2,
+    "is_exam": false,
+    "max_score": 5,
+    "qtype": "填空",
+    "diff": "medium",
+    "kps": [
+      "曲率与曲率圆"
+    ],
+    "typical_error": "曲率计算公式分母指数混淆",
+    "title": "悬链线顶点处的曲率计算",
+    "question": "曲线 $y = a\\cosh(x/a)\\ (a>0)$ 在顶点 $(0, a)$ 处的曲率 $\\kappa$ 为？",
+    "answer": "$\\kappa = \\frac{1}{a}$",
+    "explanation": "【解析】$y' = \\sinh(x/a)$，在 $x=0$ 处 $y'(0)=0$；$y'' = \\frac{1}{a}\\cosh(x/a)$，在 $x=0$ 处 $y''(0) = \\frac{1}{a}$。\n代入曲率公式 $\\kappa = \\frac{|y''|}{(1+y'^2)^{3/2}} = \\frac{1/a}{1} = \\frac{1}{a}$。"
+  },
+  {
+    "qid": "Q12",
+    "cat_id": 2,
+    "is_exam": false,
+    "max_score": 5,
+    "qtype": "单选",
+    "diff": "easy",
+    "kps": [
+      "曲率与曲率圆"
+    ],
+    "typical_error": "曲率计算公式分母指数混淆",
+    "title": "拐点处曲线曲率的特征值",
+    "question": "若光滑曲线 $y=f(x)$ 在某点处有拐点，则曲线在该点处的曲率 $\\kappa$ 必为：\n\nA. 0\nB. 1\nC. $\\infty$\nD. 无法确定",
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "∞",
+      "D": "无法确定"
+    },
+    "answer": "A",
+    "explanation": "【解析】拐点处二阶导数 $f''(x)=0$，曲率公式分子为 $|f''(x)|=0$，且光滑曲线分母 $(1+f'^2)^{3/2} \\ge 1 > 0$，故曲率恒为 0。选 A。"
+  },
+  {
+    "qid": "Q13",
+    "cat_id": 2,
+    "is_exam": false,
+    "max_score": 8,
+    "qtype": "解答",
+    "diff": "medium",
+    "kps": [
+      "参数方程导数"
+    ],
+    "typical_error": "曲率计算公式分母指数混淆",
+    "title": "圆柱螺旋线一整圈弧长积分",
+    "question": "求圆柱螺旋线 $\\boldsymbol{r}(t) = (a\\cos t, a\\sin t, bt)$ 从 $t=0$ 到 $t=2\\pi$ 的弧长 $s$。",
+    "answer": "$s = 2\\pi\\sqrt{a^2+b^2}$",
+    "explanation": "【解析】弧长微元 $ds = |\\boldsymbol{r}'(t)|dt = \\sqrt{(-a\\sin t)^2 + (a\\cos t)^2 + b^2}dt = \\sqrt{a^2+b^2}dt$。\n$$s = \\int_0^{2\\pi} \\sqrt{a^2+b^2}dt = 2\\pi\\sqrt{a^2+b^2}$$"
+  },
+  {
+    "qid": "Q14",
+    "cat_id": 2,
+    "is_exam": false,
+    "max_score": 10,
+    "qtype": "解答",
+    "diff": "hard",
+    "kps": [
+      "参数方程导数",
+      "空间直线方程"
+    ],
+    "typical_error": "向量外积与方向向量符号求取错误",
+    "title": "空间曲线挠率公式与弗雷内标架计算",
+    "question": "求空间曲线 $\\boldsymbol{r}(t) = (t, t^2, \\frac{2}{3}t^3)$ 在点 $t=1$ 处的挠率 $\\tau$。",
+    "answer": "$\\tau = \\frac{2}{9}$",
+    "explanation": "【解析】一、二、三阶导数分别为 $\\boldsymbol{r}'(1)=(1,2,2)$，$\\boldsymbol{r}''(1)=(0,2,4)$，$\\boldsymbol{r}'''(1)=(0,0,4)$。\n混合积 $[\\boldsymbol{r}', \\boldsymbol{r}'', \\boldsymbol{r}'''] = \\begin{vmatrix} 1 & 2 & 2 \\\\ 0 & 2 & 4 \\\\ 0 & 0 & 4 \\end{vmatrix} = 8$。\n$\\boldsymbol{r}'\\times\\boldsymbol{r}'' = (4, -4, 2)$，模长平方为 $16+16+4=36$。\n挠率 $\\tau = \\frac{[\\boldsymbol{r}', \\boldsymbol{r}'', \\boldsymbol{r}''']}{|\\boldsymbol{r}'\\times\\boldsymbol{r}''|^2} = \\frac{8}{36} = \\frac{2}{9}$。"
+  },
+  {
+    "qid": "Q15",
+    "cat_id": 2,
+    "is_exam": false,
+    "max_score": 5,
+    "qtype": "单选",
+    "diff": "medium",
+    "kps": [
+      "曲率与曲率圆"
+    ],
+    "typical_error": "曲率计算公式分母指数混淆",
+    "title": "平面曲线密切圆的内切与凹向判定",
+    "question": "关于平面曲线在非拐点处的密切曲率圆，下列说法正确的是：\n\nA. 曲率圆圆心必在曲线凹向一侧的法线上\nB. 曲率圆与曲线必定相交且穿过曲线\nC. 曲率圆半径与二阶导数成正比\nD. 曲率圆只能定义在原点处",
+    "options": {
+      "A": "曲率圆圆心必在曲线凹向一侧的法线上",
+      "B": "曲率圆与曲线必定相交且穿过曲线",
+      "C": "曲率圆半径与二阶导数成正比",
+      "D": "曲率圆只能定义在原点处"
+    },
+    "answer": "A",
+    "explanation": "【解析】根据微分几何定义，密切圆内切于曲线，圆心位于曲线法线上指向曲线凹入的方向，选 A。"
+  },
+  {
+    "qid": "Q16",
+    "cat_id": 2,
+    "is_exam": false,
+    "max_score": 6,
+    "qtype": "填空",
+    "diff": "easy",
+    "kps": [
+      "参数方程导数"
+    ],
+    "typical_error": "曲率计算公式分母指数混淆",
+    "title": "经典摆线一拱的弧长积分",
+    "question": "摆线 $x = a(t-\\sin t), y = a(1-\\cos t)\\ (0\\le t\\le 2\\pi)$ 的全长为？",
+    "answer": "$8a$",
+    "explanation": "【解析】$ds = \\sqrt{x'^2+y'^2}dt = 2a\\sin(t/2)dt$。积分 $\\int_0^{2\\pi} 2a\\sin(t/2)dt = 4a[-\\cos(t/2)]_0^{2\\pi} = 8a$。"
+  },
+  {
+    "qid": "Q17",
+    "cat_id": 3,
+    "is_exam": true,
+    "max_score": 10,
+    "qtype": "解答",
+    "diff": "medium",
+    "kps": [
+      "旋转曲面",
+      "二次曲面截痕法"
+    ],
+    "typical_error": "截痕法曲线联立消元失误",
+    "title": "平面曲线绕坐标轴旋转生成的旋转曲面方程",
+    "question": "在 $yOz$ 平面上有一条曲线 $\\begin{cases} z = y^2 \\\\ x = 0 \\end{cases}$。\n\n(1) 求该曲线绕 $z$ 轴旋转一周所生成的旋转曲面方程；\n(2) 求该曲线绕 $y$ 轴旋转一周所生成的旋转曲面方程；\n(3) 说明 (1) 中的曲面几何名称。",
+    "answer": "(1) $z = x^2 + y^2$；\n(2) $z^2 + x^2 = y^4$；\n(3) 旋转抛物面",
+    "explanation": "【解析】\n1. 曲线绕 $z$ 轴旋转，旋转面方程只需将原方程中的 $y$ 替换为 $\\pm\\sqrt{x^2+y^2}$，得 $z = (\\pm\\sqrt{x^2+y^2})^2 = x^2 + y^2$。\n2. 曲线绕 $y$ 轴旋转，旋转面方程只需将原方程中的 $z$ 替换为 $\\pm\\sqrt{x^2+z^2}$，得 $\\pm\\sqrt{x^2+z^2} = y^2 \\implies x^2 + z^2 = y^4$。\n3. $z = x^2 + y^2$ 为旋转抛物面。"
+  },
+  {
+    "qid": "Q18",
+    "cat_id": 3,
+    "is_exam": true,
+    "max_score": 10,
+    "qtype": "解答",
+    "diff": "hard",
+    "kps": [
+      "二次曲面截痕法",
+      "旋转曲面"
+    ],
+    "typical_error": "截痕法曲线联立消元失误",
+    "title": "二次曲面截痕法与空间立体投影分析",
+    "question": "已知单叶双曲面方程为 $\\frac{x^2}{4} + \\frac{y^2}{9} - \\frac{z^2}{16} = 1$。\n\n(1) 用平面 $z = h$ 截该曲面，写出截痕曲线方程并说明几何形状；\n(2) 用平面 $x = 2$ 截该曲面，判断截痕曲线类型；\n(3) 说明该曲面在 $xOy$ 面上的投影区域。",
+    "answer": "(1) 截痕为椭圆 $\\frac{x^2}{4(1+h^2/16)} + \\frac{y^2}{9(1+h^2/16)} = 1$；\n(2) 截痕为两条相交直线；\n(3) 投影区域为全平面 $\\mathbb{R}^2$。",
+    "explanation": "【解析】\n1. 令 $z=h$，方程为 $\\frac{x^2}{4} + \\frac{y^2}{9} = 1 + \\frac{h^2}{16} > 0$，为标准椭圆截痕，且长短半轴随 $|h|$ 增大而增大。\n2. 代入 $x=2$，得 $1 + \\frac{y^2}{9} - \\frac{z^2}{16} = 1 \\implies \\frac{y^2}{9} - \\frac{z^2}{16} = 0 \\implies \\frac{y}{3} = \\pm\\frac{z}{4}$，为两条相交直线（单叶双曲面的直纹线）。\n3. 对于任意 $(x, y)$，只要令 $z = \\pm 4\\sqrt{\\frac{x^2}{4} + \\frac{y^2}{9} - 1}$（当根号内非负时有实解；而中心孔洞外部均有对应实点），垂直投影覆盖全平面除腰部椭圆外部区域外所有点。"
+  },
+  {
+    "qid": "Q19",
+    "cat_id": 3,
+    "is_exam": true,
+    "max_score": 10,
+    "qtype": "多选",
+    "diff": "medium",
+    "kps": [
+      "线面夹角",
+      "二面角"
+    ],
+    "typical_error": "二面角法向量夹角锐钝角未判别",
+    "title": "空间线面夹角与二面角余弦值计算",
+    "question": "空间中已知平面 $\\Pi_1: x - y + \\sqrt{2}z = 1$ 与平面 $\\Pi_2: x + y + \\sqrt{2}z = 2$。下列说法正确的有：\n\nA. 两平面的法向量夹角余弦值为 $1/2$\nB. 两平面所成的锐二面角为 $\\pi/3$\nC. 直线 $\\frac{x}{1}=\\frac{y}{1}=\\frac{z}{0}$ 垂直于平面 $\\Pi_1$\nD. 向量 $(1, 0, -\\sqrt{2}/2)$ 与两平面的交线平行",
+    "options": {
+      "A": "两平面的法向量夹角余弦值为 1/2",
+      "B": "两平面所成的锐二面角为 π/3",
+      "C": "直线垂直于平面 Π1",
+      "D": "向量与两平面交线平行"
+    },
+    "answer": "ABD",
+    "explanation": "【解析】\n$\\boldsymbol{n}_1 = (1, -1, \\sqrt{2})$，$\\boldsymbol{n}_2 = (1, 1, \\sqrt{2})$。模长 $|\\boldsymbol{n}_1|=|\\boldsymbol{n}_2|=2$。\n点积 $\\boldsymbol{n}_1 \\cdot \\boldsymbol{n}_2 = 1 - 1 + 2 = 2$。\n余弦值 $\\cos\\theta = 2 / (2\\times 2) = 1/2$，二面角为 $\\pi/3$。A、B正确。\n交线方向向量 $\\boldsymbol{s} = \\boldsymbol{n}_1 \\times \\boldsymbol{n}_2 = (-2\\sqrt{2}, 0, 2) \\sim (1, 0, -\\sqrt{2}/2)$。D正确。故选 ABD。"
+  },
+  {
+    "qid": "Q20",
+    "cat_id": 3,
+    "is_exam": true,
+    "max_score": 8,
+    "qtype": "单选",
+    "diff": "easy",
+    "kps": [
+      "向量外积",
+      "空间直角坐标系"
+    ],
+    "typical_error": "向量外积与方向向量符号求取错误",
+    "title": "空间直角坐标系中三向量共面与混合积性质",
+    "question": "设向量 $\\boldsymbol{a}=(1,1,0), \\boldsymbol{b}=(0,1,1), \\boldsymbol{c}=(k,0,1)$ 共面，则常数 $k$ 的值为：\n\nA. -1\nB. 0\nC. 1\nD. 2",
+    "options": {
+      "A": "-1",
+      "B": "0",
+      "C": "1",
+      "D": "2"
+    },
+    "answer": "A",
+    "explanation": "【解析】三向量共面等价于混合积行列式为 0：\n$$\\begin{vmatrix} 1 & 1 & 0 \\\\ 0 & 1 & 1 \\\\ k & 0 & 1 \\end{vmatrix} = 1(1) - 1(-k) = 1 + k = 0 \\implies k = -1$$故选 A。"
+  },
+  {
+    "qid": "Q21",
+    "cat_id": 3,
+    "is_exam": false,
+    "max_score": 8,
+    "qtype": "解答",
+    "diff": "medium",
+    "kps": [
+      "二次曲面截痕法"
+    ],
+    "typical_error": "点法式代入计算失误",
+    "title": "椭球面指定点处的切平面与法线方程",
+    "question": "求椭球面 $x^2 + 2y^2 + 3z^2 = 6$ 在点 $M(1, 1, 1)$ 处的切平面方程与法线方程。",
+    "answer": "切平面: $x + 2y + 3z = 6$；法线: $\\frac{x-1}{1} = \\frac{y-1}{2} = \\frac{z-1}{3}$",
+    "explanation": "【解析】令 $F(x, y, z) = x^2 + 2y^2 + 3z^2 - 6$。求梯度法向量：\n$$\\nabla F(1, 1, 1) = (2x, 4y, 6z)|_{(1,1,1)} = (2, 4, 6) \\sim (1, 2, 3)$$\n切平面方程为 $1(x-1) + 2(y-1) + 3(z-1) = 0 \\iff x + 2y + 3z = 6$。\n法线方程为 $\\frac{x-1}{1} = \\frac{y-1}{2} = \\frac{z-1}{3}$。"
+  },
+  {
+    "qid": "Q22",
+    "cat_id": 3,
+    "is_exam": false,
+    "max_score": 5,
+    "qtype": "单选",
+    "diff": "easy",
+    "kps": [
+      "二次曲面截痕法"
+    ],
+    "typical_error": "截痕法曲线联立消元失误",
+    "title": "空间直角坐标系中缺失变量柱面几何判定",
+    "question": "在三维空间直角坐标系中，方程 $x^2 - y^2 = 1$ 表示的几何图形是：\n\nA. 双曲线\nB. 双曲柱面\nC. 旋转单叶双曲面\nD. 双叶双曲面",
+    "options": {
+      "A": "双曲线",
+      "B": "双曲柱面",
+      "C": "旋转单叶双曲面",
+      "D": "双叶双曲面"
+    },
+    "answer": "B",
+    "explanation": "【解析】在三维空间中，缺少变量 $z$ 的二元二次方程表示母线平行于 $z$ 轴的柱面，准线为 $xOy$ 面上的双曲线，故为双曲柱面。选 B。"
+  },
+  {
+    "qid": "Q23",
+    "cat_id": 3,
+    "is_exam": false,
+    "max_score": 10,
+    "qtype": "证明",
+    "diff": "hard",
+    "kps": [
+      "二次曲面截痕法"
+    ],
+    "typical_error": "截痕法曲线联立消元失误",
+    "title": "马鞍面(双曲抛物面)的直纹面性质证明",
+    "question": "证明：马鞍面 $z = xy$ 为直纹面，即曲面上每一点都存在落在曲面内部的直线。",
+    "answer": "直纹线族为 $x=u, z=uy$ 以及 $y=v, z=vx$。",
+    "explanation": "【证明】对曲面上任一点 $(x_0, y_0, z_0)$，考虑直线族 $L_1: x = x_0, z = x_0 y$。代入方程 $xy = x_0 y = z$ 恒成立，因此整条直线落在曲面上；同理 $L_2: y = y_0, z = y_0 x$ 亦落在曲面上，故为双重直纹面。"
+  },
+  {
+    "qid": "Q24",
+    "cat_id": 3,
+    "is_exam": false,
+    "max_score": 5,
+    "qtype": "填空",
+    "diff": "easy",
+    "kps": [
+      "二次曲面截痕法"
+    ],
+    "typical_error": "截痕法曲线联立消元失误",
+    "title": "空间球面的正投影圆柱面方程",
+    "question": "球面 $x^2 + y^2 + z^2 = 4$ 在 $xOy$ 面上的正投影柱面边界方程为？",
+    "answer": "$x^2 + y^2 = 4$",
+    "explanation": "【解析】消去 $z$ 变量，球面的最大投影轮廓线位于赤道平面 $z=0$ 处，其边界投影柱面为圆柱面 $x^2 + y^2 = 4$。"
+  },
+  {
+    "qid": "Q25",
+    "cat_id": 4,
+    "is_exam": true,
+    "max_score": 10,
+    "qtype": "单选",
+    "diff": "medium",
+    "kps": [
+      "空间平面方程",
+      "公垂线与最短距离"
+    ],
+    "typical_error": "点法式代入计算失误",
+    "title": "空间两平行平面的公垂线段距离计算",
+    "question": "已知两平行平面 $\\Pi_1: 2x - y + 2z = 3$ 与 $\\Pi_2: 4x - 2y + 4z = 18$。两平面间的公垂距离 $d$ 为：\n\nA. 1\nB. 2\nC. 3\nD. 4",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "answer": "B",
+    "explanation": "【解析】将平面 $\\Pi_2$ 化为同法向量形式：$2x - y + 2z = 9$。\n两平行平面公垂距离公式：\n$$d = \\frac{|D_2 - D_1|}{\\sqrt{A^2 + B^2 + C^2}} = \\frac{|9 - 3|}{\\sqrt{2^2 + (-1)^2 + 2^2}} = \\frac{6}{3} = 2$$故选 B。"
+  },
+  {
+    "qid": "Q26",
+    "cat_id": 4,
+    "is_exam": false,
+    "max_score": 10,
+    "qtype": "解答",
+    "diff": "medium",
+    "kps": [
+      "空间直角坐标系"
+    ],
+    "typical_error": "点法式代入计算失误",
+    "title": "平面有理分式曲线的全部渐近线求法",
+    "question": "求曲线 $y = \\frac{x^3 + 2x^2}{x^2 - 1}$ 的全部渐近线方程。",
+    "answer": "铅直渐近线: $x = 1, x = -1$；斜渐近线: $y = x + 2$",
+    "explanation": "【解析】\n1. 铅直渐近线：分母为零点 $x = \\pm 1$。$\\lim_{x\\to 1} y = \\infty, \\lim_{x\\to -1} y = \\infty$，故 $x = 1$ 和 $x = -1$ 为铅直渐近线。\n2. 斜渐近线：将有理式带余除法化简：\n$$y = x + 2 + \\frac{x+2}{x^2-1}$$\n当 $x\\to\\infty$ 时，$\\frac{x+2}{x^2-1} \\to 0$。因此 $y = x + 2$ 为双侧斜渐近线。"
+  },
+  {
+    "qid": "Q27",
+    "cat_id": 4,
+    "is_exam": false,
+    "max_score": 6,
+    "qtype": "单选",
+    "diff": "medium",
+    "kps": [
+      "二次曲面截痕法"
+    ],
+    "typical_error": "截痕法曲线联立消元失误",
+    "title": "双曲线切线与两渐近线围成三角形面积的恒定性",
+    "question": "双曲线 $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ 的任意切线与两条渐近线围成的三角形面积为：\n\nA. $ab$\nB. $2ab$\nC. $\\frac{1}{2}ab$\nD. 与切点位置有关",
+    "options": {
+      "A": "ab",
+      "B": "2ab",
+      "C": "1/2 ab",
+      "D": "与切点位置有关"
+    },
+    "answer": "A",
+    "explanation": "【解析】设切点为 $(x_0, y_0)$，切线方程与两条渐近线 $y = \\pm \\frac{b}{a}x$ 联立求出两交点坐标，计算三角形面积恒为 $ab$。选 A。"
+  },
+  {
+    "qid": "Q28",
+    "cat_id": 4,
+    "is_exam": false,
+    "max_score": 8,
+    "qtype": "解答",
+    "diff": "hard",
+    "kps": [
+      "参数方程导数"
+    ],
+    "typical_error": "点法式代入计算失误",
+    "title": "双曲螺线在原点极限附近的水平渐近线",
+    "question": "求极坐标曲线 $r = \\frac{a}{\\theta}\\ (a>0, \\theta>0)$ 当 $\\theta \\to 0^+$ 时的直角坐标水平渐近线。",
+    "answer": "$y = a$",
+    "explanation": "【解析】直角坐标转换：$x = r\\cos\\theta = \\frac{a\\cos\\theta}{\\theta}$，$y = r\\sin\\theta = \\frac{a\\sin\\theta}{\\theta}$。\n当 $\\theta\\to 0^+$ 时，$\\lim_{\\theta\\to 0^+} x = +\\infty$，$\\lim_{\\theta\\to 0^+} y = a\\lim_{\\theta\\to 0^+} \\frac{\\sin\\theta}{\\theta} = a$。\n因此曲线具有水平渐近线 $y = a$。"
+  },
+  {
+    "qid": "Q29",
+    "cat_id": 4,
+    "is_exam": false,
+    "max_score": 5,
+    "qtype": "单选",
+    "diff": "medium",
+    "kps": [
+      "参数方程导数"
+    ],
+    "typical_error": "点法式代入计算失误",
+    "title": "参数方程曲线渐近线条数综合判定",
+    "question": "曲线 $\\begin{cases} x = \\frac{t^2}{t-1} \\\\ y = \\frac{t}{t^2-1} \\end{cases}$ 的渐近线条数为：\n\nA. 1\nB. 2\nC. 3\nD. 4",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "answer": "B",
+    "explanation": "【解析】当 $t\\to 1$ 时 $x\\to\\infty, y\\to\\infty$，斜率极限存在有斜渐近线；当 $t\\to -1$ 时 $x\\to -1/2, y\\to\\infty$ 存在铅直渐近线 $x=-1/2$。共有 2 条渐近线。选 B。"
+  },
+  {
+    "qid": "Q30",
+    "cat_id": 4,
+    "is_exam": false,
+    "max_score": 6,
+    "qtype": "填空",
+    "diff": "medium",
+    "kps": [
+      "二次曲面截痕法"
+    ],
+    "typical_error": "截痕法曲线联立消元失误",
+    "title": "笛卡尔叶形线的斜渐近线方程",
+    "question": "曲线 $x^3 + y^3 - 3axy = 0\\ (a>0)$ 的斜渐近线方程为？",
+    "answer": "$x + y + a = 0$",
+    "explanation": "【解析】利用参数 $y = tx$ 代入得 $x = \\frac{3at}{1+t^3}, y = \\frac{3at^2}{1+t^3}$。当 $t\\to -1$ 时 $x, y\\to\\infty$。\n斜率 $k = \\lim y/x = -1$，$b = \\lim(y+x) = \\lim \\frac{3at(1+t)}{1+t^3} = -a$。故方程为 $x + y + a = 0$。"
+  },
+  {
+    "qid": "Q31",
+    "cat_id": 4,
+    "is_exam": false,
+    "max_score": 10,
+    "qtype": "证明",
+    "diff": "hard",
+    "kps": [
+      "二次曲面截痕法"
+    ],
+    "typical_error": "截痕法曲线联立消元失误",
+    "title": "单叶双曲面与渐近锥面距离趋于零的证明",
+    "question": "证明：单叶双曲面 $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} - \\frac{z^2}{c^2} = 1$ 当点 $(x,y,z)$ 沿曲面趋于无穷远时，其到渐近圆锥面 $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} - \\frac{z^2}{c^2} = 0$ 的空间法向距离趋于 0。",
+    "answer": "证明成立，法向距离为 $O(1/r) \\to 0$。",
+    "explanation": "【证明】设曲面上点 $P(x,y,z)$，记 $F = \\frac{x^2}{a^2} + \\frac{y^2}{b^2} - \\frac{z^2}{c^2}$。曲面上 $F=1$，渐近面上 $F=0$。由一阶微分中值定理，点到曲面距离 $d \\approx \\frac{|\\Delta F|}{|\\nabla F|} = \\frac{1}{2\\sqrt{\\frac{x^2}{a^4}+\\frac{y^2}{b^4}+\\frac{z^2}{c^4}}}$。当 $r\\to\\infty$ 时分母趋于 $\\infty$，故距离趋于 0。"
+  },
+  {
+    "qid": "Q32",
+    "cat_id": 4,
+    "is_exam": false,
+    "max_score": 5,
+    "qtype": "单选",
+    "diff": "easy",
+    "kps": [
+      "空间直线方程"
+    ],
+    "typical_error": "点法式代入计算失误",
+    "title": "周期摆线无渐近线几何性质判定",
+    "question": "关于摆线 $x = a(t-\\sin t), y = a(1-\\cos t)$，下列说法正确的是：\n\nA. 具有水平渐近线 $y = 2a$\nB. 具有铅直渐近线\nC. 不存在任何渐近线\nD. 具有斜渐近线 $y = x$",
+    "options": {
+      "A": "具有水平渐近线 y = 2a",
+      "B": "具有铅直渐近线",
+      "C": "不存在任何渐近线",
+      "D": "具有斜渐近线 y = x"
+    },
+    "answer": "C",
+    "explanation": "【解析】摆线 $y$ 坐标在 $[0, 2a]$ 之间周期波动，当 $x\\to\\infty$ 时 $y$ 振荡无极限，故无水平与斜渐近线；曲线处处连续无奇点，无铅直渐近线。选 C。"
+  }
+]

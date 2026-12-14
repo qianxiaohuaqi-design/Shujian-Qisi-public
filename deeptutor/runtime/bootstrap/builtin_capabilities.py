@@ -1,0 +1,12 @@
+"""Built-in capability class paths."""
+
+BUILTIN_CAPABILITY_CLASSES: dict[str, str] = {
+    "chat": "deeptutor.agents.chat.capability:ChatCapability",
+    "deep_solve": "deeptutor.capabilities.solve.capability:DeepSolveCapability",
+    "deep_question": "deeptutor.agents.question.capability:DeepQuestionCapability",
+    "deep_research": "deeptutor.agents.research.capability:DeepResearchCapability",
+    "math_animator": "deeptutor.agents.math_animator.capability:MathAnimatorCapability",
+    "visualize": "deeptutor.agents.visualize.capability:VisualizeCapability",
+    "mastery_path": "deeptutor.capabilities.mastery.capability:MasteryPathCapability",
+    "immersive_reading": "deeptutor.capabilities.reading.mode:ImmersiveReadingCapability",
+}

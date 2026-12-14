@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">数见·启思</title>
+  <rect width="64" height="64" rx="18" fill="#126B62"/>
+  <path d="M13 25 29 33V49L13 41Z" fill="#F7F6EE"/>
+  <path d="M35 33 51 25V41L35 49Z" fill="#C8DDD1"/>
+  <path d="M16 22 32 13 48 22 32 31Z" fill="none" stroke="#EAC98C" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M32 35V48" stroke="#EAC98C" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="51" cy="14" r="3" fill="#EAC98C"/>
+</svg>

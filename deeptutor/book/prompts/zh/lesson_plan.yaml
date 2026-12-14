@@ -1,0 +1,66 @@
+preset: high_school_math_lesson
+
+lesson_types:
+  new_lesson: 新授课，突出概念形成、直观探索与例题迁移。
+  exercise_lesson: 习题课，突出方法归纳、典型例题、变式与纠错。
+  exam_review: 试卷讲评课，突出考情、失分原因、共性错误与再练。
+  senior_review: 高三复习课，突出知识网络、考向、综合迁移与限时检测。
+
+prompt: |
+  这是空间解析几何与高阶数学完整教案，不是单段讲义。章节必须覆盖下面全部必备板块，
+  本教案预设的完整性优先于 proposal 中的 estimated_chapters 数量建议。
+  每个章节的 lesson_section 使用对应 key。保留并引用探索报告里的 kb、
+  notebook、questions、chat 来源，不要重新检索或虚构来源。几何例题应规划
+  interactive 内容，以便后续关联已有 2D/3D HTML 课件。
+
+required_sections:
+  - key: teaching_objectives
+    title: 教学目标
+    aliases: [教学目标, 学习目标, 素养目标]
+    content_type: theory
+    objective: 明确知识、能力与数学核心素养目标。
+  - key: exam_analysis
+    title: 数理考向与学情分析
+    aliases: [数理考向与学情分析, 考向与学情分析, 考向分析, 学情分析, 命题分析, 考情分析, 高考考情分析, 高考考情]
+    content_type: theory
+    objective: 说明教学大纲与考试大纲要求、常见考向、题型与分值特点。
+  - key: key_difficult_points
+    title: 教学重点与难点
+    aliases: [教学重难点, 重点与难点, 重难点]
+    content_type: concept
+    objective: 区分教学重点、学习难点与突破策略。
+  - key: lesson_intro
+    title: 课堂导入
+    aliases: [课堂导入, 情境导入, 新课导入]
+    content_type: concept
+    objective: 用问题或情境激活前置知识并引出本课主题。
+  - key: worked_examples
+    title: 例题精讲
+    aliases: [例题精讲, 典型例题, 例题讲解]
+    content_type: derivation
+    objective: 选取典型例题，呈现关键推导、方法选择与规范表达。
+  - key: variant_practice
+    title: 变式训练
+    aliases: [变式训练, 变式题, 迁移训练]
+    content_type: practice
+    objective: 围绕例题改变条件、设问或结论，训练方法迁移。
+  - key: classroom_inquiry
+    title: 课堂探究
+    aliases: [课堂探究, 合作探究, 探究活动]
+    content_type: concept
+    objective: 设计学生可参与、可讨论、可验证的探究任务。
+  - key: classroom_assessment
+    title: 当堂检测
+    aliases: [当堂检测, 课堂检测, 达标检测]
+    content_type: practice
+    objective: 用少量分层题检测本课目标是否达成。
+  - key: board_design
+    title: 板书设计
+    aliases: [板书设计, 板书]
+    content_type: theory
+    objective: 给出结构清楚、突出主线和易错点的板书布局。
+  - key: homework
+    title: 课后作业与分层练习
+    aliases: [课后作业, 分层作业, 作业设计, 分层练习]
+    content_type: practice
+    objective: 配置基础、提升与拓展任务，并说明预计用时。
